@@ -1,0 +1,1297 @@
+
+======================================================================
+TIMESTAMP: 2026-11-26 12:52:19
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 12:55:51
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 13:57:42
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 13:58:10
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 14:02:33
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 14:03:21
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 14:06:16
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 14:07:52
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 14:08:10
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 14:25:51
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 14:27:37
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 14:28:14
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 14:28:28
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 15:25:22
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 15:41:48
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 15:43:47
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 16:38:40
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 16:39:14
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 16:39:50
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 16:59:11
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 17:01:29
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 17:03:57
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 17:06:24
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:25:27
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:27:13
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:27:14
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:29:24
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:29:34
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:31:06
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:32:24
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:49:25
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:49:26
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:59:22
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:59:28
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:59:39
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 18:59:40
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-26 23:43:39
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 01:17:44
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 01:19:16
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 01:20:22
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 09:41:11
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 10:06:47
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=3.00, y=3.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(10.00, 18.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 10:09:24
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 10:10:23
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 10:19:59
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 10:35:35
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 10:37:16
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-27 10:40:49
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 11:37:53
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 12:26:33
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 13:26:56
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 14:55:49
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 15:00:17
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 15:07:23
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 15:46:50
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 15:49:16
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 15:50:04
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 16:14:34
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 16:16:33
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 16:27:08
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 16:34:16
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 17:31:25
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 17:33:04
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 17:43:28
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 17:45:09
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 17:46:33
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 17:48:22
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 18:06:09
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 18:07:23
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 18:08:13
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 18:09:58
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 18:12:15
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 19:11:47
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-28 22:19:03
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-29 00:01:51
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-11-29 00:11:10
+EXCEPTION: ValueError: AUDIT_TEST_ERROR_FOR_RESILIENCE
+STEP COUNT: 0
+SIM TIME: 0.00s
+FSM STATE: NavigationState.PATH_FOLLOWING
+ROVER STATE: x=5.00, y=5.00, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(15.00, 35.00), vel=(0.53, -0.53), pattern=straight_line
+TRACEBACK:
+NoneType: None
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-12-01 20:46:03
+EXCEPTION: TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+STEP COUNT: 554
+SIM TIME: 44.32s
+FSM STATE: NavigationState.GOAL_REACHED
+ROVER STATE: x=43.72, y=44.23, theta=0.54, v=0.00, w=0.00
+DYNAMIC OBSTACLES (2):
+  id=1, pos=(27.06, 15.82), vel=(-0.80, -0.59), pattern=random
+  id=2, pos=(27.59, 40.66), vel=(-0.96, 0.28), pattern=random
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1140, in run
+    self._handle_events()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1262, in _handle_events
+    if hasattr(self, 'btn_run_comparison') and self.btn_run_comparison.handle_event(event): continue
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 365, in handle_event
+    self.callback()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1074, in _run_head_to_head_comparison
+    m1 = self._run_custom_canvas_trial("M1")
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1047, in _run_custom_canvas_trial
+    return PerformanceMetrics(
+        trial_id=f"custom_{algo_id}",
+    ...<17 lines>...
+        max_comp_time_ms=0.0,
+    )
+TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-12-01 20:46:06
+EXCEPTION: TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+STEP COUNT: 554
+SIM TIME: 44.32s
+FSM STATE: NavigationState.GOAL_REACHED
+ROVER STATE: x=43.72, y=44.23, theta=0.54, v=0.00, w=0.00
+DYNAMIC OBSTACLES (2):
+  id=1, pos=(27.06, 15.82), vel=(-0.80, -0.59), pattern=random
+  id=2, pos=(27.59, 40.66), vel=(-0.96, 0.28), pattern=random
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1140, in run
+    self._handle_events()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1262, in _handle_events
+    if hasattr(self, 'btn_run_comparison') and self.btn_run_comparison.handle_event(event): continue
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 365, in handle_event
+    self.callback()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1074, in _run_head_to_head_comparison
+    m1 = self._run_custom_canvas_trial("M1")
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1047, in _run_custom_canvas_trial
+    return PerformanceMetrics(
+        trial_id=f"custom_{algo_id}",
+    ...<17 lines>...
+        max_comp_time_ms=0.0,
+    )
+TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-12-01 20:46:08
+EXCEPTION: TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+STEP COUNT: 554
+SIM TIME: 44.32s
+FSM STATE: NavigationState.GOAL_REACHED
+ROVER STATE: x=43.72, y=44.23, theta=0.54, v=0.00, w=0.00
+DYNAMIC OBSTACLES (2):
+  id=1, pos=(27.06, 15.82), vel=(-0.80, -0.59), pattern=random
+  id=2, pos=(27.59, 40.66), vel=(-0.96, 0.28), pattern=random
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1140, in run
+    self._handle_events()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1262, in _handle_events
+    if hasattr(self, 'btn_run_comparison') and self.btn_run_comparison.handle_event(event): continue
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 365, in handle_event
+    self.callback()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1074, in _run_head_to_head_comparison
+    m1 = self._run_custom_canvas_trial("M1")
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1047, in _run_custom_canvas_trial
+    return PerformanceMetrics(
+        trial_id=f"custom_{algo_id}",
+    ...<17 lines>...
+        max_comp_time_ms=0.0,
+    )
+TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-12-01 20:46:12
+EXCEPTION: TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+STEP COUNT: 554
+SIM TIME: 44.32s
+FSM STATE: NavigationState.GOAL_REACHED
+ROVER STATE: x=43.72, y=44.23, theta=0.54, v=0.00, w=0.00
+DYNAMIC OBSTACLES (2):
+  id=1, pos=(27.06, 15.82), vel=(-0.80, -0.59), pattern=random
+  id=2, pos=(27.59, 40.66), vel=(-0.96, 0.28), pattern=random
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1140, in run
+    self._handle_events()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1262, in _handle_events
+    if hasattr(self, 'btn_run_comparison') and self.btn_run_comparison.handle_event(event): continue
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 365, in handle_event
+    self.callback()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1074, in _run_head_to_head_comparison
+    m1 = self._run_custom_canvas_trial("M1")
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1047, in _run_custom_canvas_trial
+    return PerformanceMetrics(
+        trial_id=f"custom_{algo_id}",
+    ...<17 lines>...
+        max_comp_time_ms=0.0,
+    )
+TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-12-01 20:46:14
+EXCEPTION: TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+STEP COUNT: 554
+SIM TIME: 44.32s
+FSM STATE: NavigationState.GOAL_REACHED
+ROVER STATE: x=43.72, y=44.23, theta=0.54, v=0.00, w=0.00
+DYNAMIC OBSTACLES (2):
+  id=1, pos=(27.06, 15.82), vel=(-0.80, -0.59), pattern=random
+  id=2, pos=(27.59, 40.66), vel=(-0.96, 0.28), pattern=random
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1140, in run
+    self._handle_events()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1262, in _handle_events
+    if hasattr(self, 'btn_run_comparison') and self.btn_run_comparison.handle_event(event): continue
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 365, in handle_event
+    self.callback()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1074, in _run_head_to_head_comparison
+    m1 = self._run_custom_canvas_trial("M1")
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1047, in _run_custom_canvas_trial
+    return PerformanceMetrics(
+        trial_id=f"custom_{algo_id}",
+    ...<17 lines>...
+        max_comp_time_ms=0.0,
+    )
+TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-12-01 20:46:18
+EXCEPTION: TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+STEP COUNT: 554
+SIM TIME: 44.32s
+FSM STATE: NavigationState.GOAL_REACHED
+ROVER STATE: x=43.72, y=44.23, theta=0.54, v=0.00, w=0.00
+DYNAMIC OBSTACLES (2):
+  id=1, pos=(27.06, 15.82), vel=(-0.80, -0.59), pattern=random
+  id=2, pos=(27.59, 40.66), vel=(-0.96, 0.28), pattern=random
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1140, in run
+    self._handle_events()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1262, in _handle_events
+    if hasattr(self, 'btn_run_comparison') and self.btn_run_comparison.handle_event(event): continue
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 365, in handle_event
+    self.callback()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1074, in _run_head_to_head_comparison
+    m1 = self._run_custom_canvas_trial("M1")
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1047, in _run_custom_canvas_trial
+    return PerformanceMetrics(
+        trial_id=f"custom_{algo_id}",
+    ...<17 lines>...
+        max_comp_time_ms=0.0,
+    )
+TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-12-01 20:46:20
+EXCEPTION: TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+STEP COUNT: 554
+SIM TIME: 44.32s
+FSM STATE: NavigationState.GOAL_REACHED
+ROVER STATE: x=43.72, y=44.23, theta=0.54, v=0.00, w=0.00
+DYNAMIC OBSTACLES (2):
+  id=1, pos=(27.06, 15.82), vel=(-0.80, -0.59), pattern=random
+  id=2, pos=(27.59, 40.66), vel=(-0.96, 0.28), pattern=random
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1140, in run
+    self._handle_events()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1262, in _handle_events
+    if hasattr(self, 'btn_run_comparison') and self.btn_run_comparison.handle_event(event): continue
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 365, in handle_event
+    self.callback()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1074, in _run_head_to_head_comparison
+    m1 = self._run_custom_canvas_trial("M1")
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1047, in _run_custom_canvas_trial
+    return PerformanceMetrics(
+        trial_id=f"custom_{algo_id}",
+    ...<17 lines>...
+        max_comp_time_ms=0.0,
+    )
+TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-12-01 20:46:38
+EXCEPTION: TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+STEP COUNT: 487
+SIM TIME: 38.96s
+FSM STATE: NavigationState.GOAL_REACHED
+ROVER STATE: x=43.95, y=43.95, theta=0.79, v=0.00, w=0.00
+DYNAMIC OBSTACLES (1):
+  id=1, pos=(42.55, 7.45), vel=(0.71, -0.71), pattern=straight_line
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1140, in run
+    self._handle_events()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1262, in _handle_events
+    if hasattr(self, 'btn_run_comparison') and self.btn_run_comparison.handle_event(event): continue
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 365, in handle_event
+    self.callback()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1074, in _run_head_to_head_comparison
+    m1 = self._run_custom_canvas_trial("M1")
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1047, in _run_custom_canvas_trial
+    return PerformanceMetrics(
+        trial_id=f"custom_{algo_id}",
+    ...<17 lines>...
+        max_comp_time_ms=0.0,
+    )
+TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-12-01 20:47:18
+EXCEPTION: TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+STEP COUNT: 490
+SIM TIME: 39.20s
+FSM STATE: NavigationState.GOAL_REACHED
+ROVER STATE: x=43.94, y=43.94, theta=0.78, v=0.00, w=0.00
+DYNAMIC OBSTACLES (0):
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1140, in run
+    self._handle_events()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1262, in _handle_events
+    if hasattr(self, 'btn_run_comparison') and self.btn_run_comparison.handle_event(event): continue
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 365, in handle_event
+    self.callback()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1074, in _run_head_to_head_comparison
+    m1 = self._run_custom_canvas_trial("M1")
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1047, in _run_custom_canvas_trial
+    return PerformanceMetrics(
+        trial_id=f"custom_{algo_id}",
+    ...<17 lines>...
+        max_comp_time_ms=0.0,
+    )
+TypeError: PerformanceMetrics.__init__() got an unexpected keyword argument 'replanning_frequency'
+======================================================================
+
+======================================================================
+TIMESTAMP: 2026-12-02 21:51:45
+EXCEPTION: AttributeError: type object 'NavigationState' has no attribute 'TERMINAL_GOAL_CAPTURE'
+STEP COUNT: 553
+SIM TIME: 44.24s
+FSM STATE: NavigationState.TEMPORARY_AVOIDANCE
+ROVER STATE: x=42.93, y=43.86, theta=1.99, v=0.00, w=0.00
+DYNAMIC OBSTACLES (2):
+  id=1, pos=(46.28, 3.72), vel=(0.71, -0.71), pattern=straight_line
+  id=2, pos=(46.20, 43.53), vel=(-0.96, 0.28), pattern=random
+TRACEBACK:
+Traceback (most recent call last):
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\gui\interactive_app.py", line 1240, in run
+    self.simulator.step()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\simulation\simulator.py", line 257, in step
+    self._execute_navigation_cycle()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nshre\OneDrive - Amrita vishwa vidyapeetham\sem3 all projects files and information\MSA_Autonomous_Rover_Project\autonomous_rover_research\simulation\simulator.py", line 1803, in _execute_navigation_cycle
+    self.fsm.transition_to(NavigationState.TERMINAL_GOAL_CAPTURE, self.sim_time, "Destination Reached Safely via Bypass Detour")
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'NavigationState' has no attribute 'TERMINAL_GOAL_CAPTURE'
+======================================================================

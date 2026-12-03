@@ -1,0 +1,53 @@
+# Default Navigation Configuration
+environment:
+  width: 50.0            # meters
+  height: 50.0           # meters
+  resolution: 0.5        # grid cell size (meters)
+  dt: 0.1                # simulation time step (seconds)
+  boundary_padding: 0.5  # meters
+
+rover:
+  radius: 0.45           # meters (physical footprint)
+  v_max: 1.5             # m/s maximum forward speed
+  v_min: 0.0             # m/s minimum speed (non-negative for unicycle forward)
+  w_max: 1.2             # rad/s maximum angular speed
+  a_max: 0.8             # m/s^2 maximum linear acceleration
+  alpha_max: 1.5         # rad/s^2 maximum angular acceleration
+  initial_x: 5.0         # default source X
+  initial_y: 5.0         # default source Y
+  initial_theta: 0.0     # rad initial orientation
+  goal_x: 45.0           # default destination X
+  goal_y: 45.0           # default destination Y
+  goal_tolerance: 0.5    # meters
+
+planning:
+  rejoin_tolerance: 0.4  # meters distance to resume global route
+  heading_tolerance: 0.35 # rad heading alignment to resume route
+  pure_pursuit_lookahead: 1.5 # meters
+  deviation_threshold: 0.35   # meters cross-track error to trigger deviation mode
+  sensing_radius: 8.0         # meters sensor range
+
+prediction:
+  horizon: 4.0           # seconds prediction horizon
+  dt_pred: 0.2           # seconds prediction discretization
+  process_noise: 0.1     # Kalman process noise q
+  measurement_noise: 0.15# Kalman observation noise sigma
+  reliability_window: 10 # frames for residual rolling window
+  gamma_risk: 2.0        # uncertainty multiplier for dynamic buffer
+
+recovery:
+  search_distance: 12.0  # meters forward lookahead along path
+  min_progress_delta: 0.5# meters minimum forward progress past departure
+  candidate_spacing: 1.0 # meters spacing between candidate waypoints
+  w_distance: 0.25       # weight travel cost
+  w_risk: 0.25           # weight predicted collision risk
+  w_uncertainty: 0.15    # weight prediction uncertainty
+  w_progress: 0.25       # weight progress penalty
+  w_switching: 0.10      # weight target switching penalty
+  hysteresis_delta: 0.08 # cost difference required to switch target
+  commit_duration: 1.2   # seconds minimum dwell time on chosen target
+  max_turn_angle: 1.8    # rad maximum allowable turn to candidate (~103 deg)
+
+dashboard:
+  playback_speed: 1.0    # multiplier for visualization
+  theme: "dark"

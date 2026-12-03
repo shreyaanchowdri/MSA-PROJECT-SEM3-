@@ -1,0 +1,1738 @@
+{
+  "metrics": {
+    "trial_id": "scenario_d_M4_seed42",
+    "algorithm_id": "M4",
+    "scenario_id": "scenario_d",
+    "seed": 42,
+    "goal_success": 1.0,
+    "collision": 0.0,
+    "min_clearance": 1.976,
+    "path_length": 58.54,
+    "travel_time": 43.3,
+    "max_deviation": 3.425,
+    "recovery_success": 1.0,
+    "recovery_time": 11.9,
+    "recovery_attempts": 44,
+    "target_switches": 0,
+    "unnecessary_switches_prevented": 0,
+    "emergency_stops": 0,
+    "replanning_frequency": 44,
+    "mean_comp_time_ms": 0.86,
+    "max_comp_time_ms": 5.44
+  },
+  "trajectory": [
+    {
+      "x": 5.0,
+      "y": 5.0,
+      "theta": 0.7853981633974483,
+      "v": 0.0,
+      "w": 0.0,
+      "time": 0.0
+    },
+    {
+      "x": 5.070710678118655,
+      "y": 5.070710678118655,
+      "theta": 0.7853981633974483,
+      "v": 0.4000000000000001,
+      "w": 0.0,
+      "time": 0.5
+    },
+    {
+      "x": 5.282842712474619,
+      "y": 5.282842712474619,
+      "theta": 0.7853981633974483,
+      "v": 0.8000000000000003,
+      "w": 0.0,
+      "time": 0.9999999999999999
+    },
+    {
+      "x": 5.636396103067893,
+      "y": 5.636396103067893,
+      "theta": 0.7853981633974483,
+      "v": 1.2000000000000006,
+      "w": 0.0,
+      "time": 1.5000000000000002
+    },
+    {
+      "x": 6.126421102430171,
+      "y": 6.126421102430171,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 2.0000000000000004
+    },
+    {
+      "x": 6.65675118832008,
+      "y": 6.65675118832008,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 2.500000000000001
+    },
+    {
+      "x": 7.18708127420999,
+      "y": 7.18708127420999,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 3.0000000000000013
+    },
+    {
+      "x": 7.7174113600998995,
+      "y": 7.7174113600998995,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 3.5000000000000018
+    },
+    {
+      "x": 8.24774144598981,
+      "y": 8.24774144598981,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 4.000000000000002
+    },
+    {
+      "x": 8.77807153187972,
+      "y": 8.77807153187972,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 4.5
+    },
+    {
+      "x": 9.30840161776963,
+      "y": 9.30840161776963,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 4.999999999999998
+    },
+    {
+      "x": 9.838731703659539,
+      "y": 9.838731703659539,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 5.4999999999999964
+    },
+    {
+      "x": 10.369061789549448,
+      "y": 10.369061789549448,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 5.999999999999995
+    },
+    {
+      "x": 10.899391875439358,
+      "y": 10.899391875439358,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 6.499999999999993
+    },
+    {
+      "x": 11.429721961329268,
+      "y": 11.429721961329268,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 6.999999999999991
+    },
+    {
+      "x": 11.960052047219177,
+      "y": 11.960052047219177,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 7.499999999999989
+    },
+    {
+      "x": 12.490382133109087,
+      "y": 12.490382133109087,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 7.999999999999988
+    },
+    {
+      "x": 13.020712218998996,
+      "y": 13.020712218998996,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 8.499999999999986
+    },
+    {
+      "x": 13.551042304888906,
+      "y": 13.551042304888906,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 8.999999999999984
+    },
+    {
+      "x": 14.081372390778816,
+      "y": 14.081372390778816,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 9.499999999999982
+    },
+    {
+      "x": 14.611702476668725,
+      "y": 14.611702476668725,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 9.99999999999998
+    },
+    {
+      "x": 15.142032562558635,
+      "y": 15.142032562558635,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 10.499999999999979
+    },
+    {
+      "x": 15.672362648448544,
+      "y": 15.672362648448544,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 10.999999999999977
+    },
+    {
+      "x": 16.202692734338456,
+      "y": 16.202692734338456,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 11.499999999999975
+    },
+    {
+      "x": 16.733022820228374,
+      "y": 16.733022820228374,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 11.999999999999973
+    },
+    {
+      "x": 17.263352906118293,
+      "y": 17.263352906118293,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 12.499999999999972
+    },
+    {
+      "x": 17.79368299200821,
+      "y": 17.79368299200821,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 12.99999999999997
+    },
+    {
+      "x": 18.28350994773279,
+      "y": 18.349569364261576,
+      "theta": 0.9728981633974483,
+      "v": 1.5,
+      "w": 0.7500000000000001,
+      "time": 13.499999999999968
+    },
+    {
+      "x": 18.58177519683927,
+      "y": 19.02977011834297,
+      "theta": 1.295398163397449,
+      "v": 1.42,
+      "w": 0.30000000000000004,
+      "time": 13.999999999999966
+    },
+    {
+      "x": 18.74108574136372,
+      "y": 19.620830852865733,
+      "theta": 1.2578981633974493,
+      "v": 1.0646183357701278,
+      "w": -0.45000000000000007,
+      "time": 14.499999999999964
+    },
+    {
+      "x": 18.99947252299769,
+      "y": 20.128575563764215,
+      "theta": 0.9430085379437738,
+      "v": 1.260296734568581,
+      "w": -0.6091671522272034,
+      "time": 14.999999999999963
+    },
+    {
+      "x": 19.466685531447283,
+      "y": 20.61706370161827,
+      "theta": 0.6966771364203774,
+      "v": 1.4292681390492785,
+      "w": -0.36886281939175675,
+      "time": 15.499999999999961
+    },
+    {
+      "x": 20.053458965948284,
+      "y": 21.071670280246188,
+      "theta": 0.6397457267244993,
+      "v": 1.473439144629627,
+      "w": -0.21886281939175672,
+      "time": 15.99999999999996
+    },
+    {
+      "x": 20.669231853835235,
+      "y": 21.48870882112622,
+      "theta": 0.5643560789581921,
+      "v": 1.4978928809244016,
+      "w": -0.06814157268442896,
+      "time": 16.499999999999964
+    },
+    {
+      "x": 21.305172492863125,
+      "y": 21.885803408555287,
+      "theta": 0.5608996158308432,
+      "v": 1.499181013048495,
+      "w": 0.0431992137778183,
+      "time": 16.99999999999997
+    },
+    {
+      "x": 21.932687960464094,
+      "y": 22.29429620458796,
+      "theta": 0.5972835542141128,
+      "v": 1.4961761999713021,
+      "w": 0.09422080473672226,
+      "time": 17.49999999999998
+    },
+    {
+      "x": 22.54021457198207,
+      "y": 22.7301534197474,
+      "theta": 0.6481560161382074,
+      "v": 1.495369693063382,
+      "w": 0.10421941803481352,
+      "time": 17.999999999999986
+    },
+    {
+      "x": 23.072925443247417,
+      "y": 23.158638858422147,
+      "theta": 0.6846814835745927,
+      "v": 1.1754906417312154,
+      "w": -0.1970788965896786,
+      "time": 18.499999999999993
+    },
+    {
+      "x": 23.507933128161426,
+      "y": 23.439781746794804,
+      "theta": 0.39864203527975306,
+      "v": 1.0954906417312154,
+      "w": -0.9470788965896787,
+      "time": 19.0
+    },
+    {
+      "x": 24.143344351641236,
+      "y": 23.519168518299765,
+      "theta": -0.14283557852663442,
+      "v": 1.4954906417312157,
+      "w": -1.2,
+      "time": 19.500000000000007
+    },
+    {
+      "x": 24.80830172033752,
+      "y": 23.205394864995576,
+      "theta": -0.7353355785266347,
+      "v": 1.42,
+      "w": -1.0499999999999998,
+      "time": 20.000000000000014
+    },
+    {
+      "x": 25.173574114584202,
+      "y": 22.72042119882042,
+      "theta": -1.0728355785266341,
+      "v": 1.0199999999999996,
+      "w": -0.2999999999999997,
+      "time": 20.50000000000002
+    },
+    {
+      "x": 25.366762427731082,
+      "y": 22.354316832122944,
+      "theta": -1.035335578526634,
+      "v": 0.7,
+      "w": 0.4500000000000004,
+      "time": 21.00000000000003
+    },
+    {
+      "x": 25.593768342819004,
+      "y": 22.091085667151095,
+      "theta": -0.622835578526634,
+      "v": 0.7,
+      "w": 1.2,
+      "time": 21.500000000000036
+    },
+    {
+      "x": 25.920927044978548,
+      "y": 21.981638206811752,
+      "theta": -0.022835578526633427,
+      "v": 0.7,
+      "w": 1.2,
+      "time": 22.000000000000043
+    },
+    {
+      "x": 26.224091601644403,
+      "y": 22.06029575153038,
+      "theta": 0.5096644214733668,
+      "v": 0.6,
+      "w": 0.7499999999999998,
+      "time": 22.50000000000005
+    },
+    {
+      "x": 26.515496822617994,
+      "y": 22.277570619108,
+      "theta": 0.6971644214733663,
+      "v": 0.9200000000000002,
+      "w": -3.3306690738754696e-16,
+      "time": 23.000000000000057
+    },
+    {
+      "x": 26.96743751664572,
+      "y": 22.6069348130466,
+      "theta": 0.524664421473366,
+      "v": 1.3200000000000005,
+      "w": -0.4500000000000004,
+      "time": 23.500000000000064
+    },
+    {
+      "x": 27.615528232534693,
+      "y": 22.940523379836478,
+      "theta": 0.4871644214733659,
+      "v": 1.5,
+      "w": 0.2999999999999997,
+      "time": 24.00000000000007
+    },
+    {
+      "x": 28.217860407467423,
+      "y": 23.374875852935148,
+      "theta": 0.8215545445139454,
+      "v": 1.42,
+      "w": 0.9878024608115843,
+      "time": 24.500000000000078
+    },
+    {
+      "x": 28.580796058868582,
+      "y": 23.95996825819577,
+      "theta": 1.157345518636479,
+      "v": 1.4454947564731384,
+      "w": 0.40560536677412307,
+      "time": 25.000000000000085
+    },
+    {
+      "x": 28.82938686381206,
+      "y": 24.65606853553251,
+      "theta": 1.2748856640795028,
+      "v": 1.4966431564314508,
+      "w": 0.10037075810081086,
+      "time": 25.500000000000092
+    },
+    {
+      "x": 29.037776695283306,
+      "y": 25.376031672201144,
+      "theta": 1.2928868639987794,
+      "v": 1.4999484296534722,
+      "w": -0.0124383248908988,
+      "time": 26.0000000000001
+    },
+    {
+      "x": 29.251303037020435,
+      "y": 26.09441667021483,
+      "theta": 1.2663649546653106,
+      "v": 1.4975764088183885,
+      "w": -0.08528031613610576,
+      "time": 26.500000000000107
+    },
+    {
+      "x": 29.491167205041272,
+      "y": 26.803502147976538,
+      "theta": 1.2210880208095851,
+      "v": 1.4971357206974043,
+      "w": -0.0927123184900811,
+      "time": 27.000000000000114
+    },
+    {
+      "x": 29.76541177114738,
+      "y": 27.499559892257583,
+      "theta": 1.1694571563238991,
+      "v": 1.495876249556015,
+      "w": -0.11125162439474146,
+      "time": 27.50000000000012
+    },
+    {
+      "x": 30.075513495736075,
+      "y": 28.180386000901287,
+      "theta": 1.1176190792594412,
+      "v": 1.4969387707418136,
+      "w": -0.09584786478500895,
+      "time": 28.000000000000128
+    },
+    {
+      "x": 30.41969821636411,
+      "y": 28.844869870839453,
+      "theta": 1.0687664299659438,
+      "v": 1.4967759979171322,
+      "w": -0.09836398205449237,
+      "time": 28.500000000000135
+    },
+    {
+      "x": 30.790615395080547,
+      "y": 29.492467455999357,
+      "theta": 1.0530565768765374,
+      "v": 1.4835863818724209,
+      "w": 0.17970200235975003,
+      "time": 29.000000000000142
+    },
+    {
+      "x": 31.14048303277975,
+      "y": 30.152570909203607,
+      "theta": 1.0996865052659635,
+      "v": 1.4999530711108229,
+      "w": 0.010013881209764264,
+      "time": 29.50000000000015
+    },
+    {
+      "x": 31.485780640859947,
+      "y": 30.817489023011795,
+      "theta": 1.0755611492004737,
+      "v": 1.4959696624800487,
+      "w": -0.09500571813403055,
+      "time": 30.000000000000156
+    },
+    {
+      "x": 31.85913924492139,
+      "y": 31.46411492821114,
+      "theta": 1.0153896247696421,
+      "v": 1.4918239344131854,
+      "w": -0.13716603612051295,
+      "time": 30.500000000000163
+    },
+    {
+      "x": 32.274184504580546,
+      "y": 32.08359401526855,
+      "theta": 0.9456856718229574,
+      "v": 1.4920319605907255,
+      "w": -0.13642708228975725,
+      "time": 31.00000000000017
+    },
+    {
+      "x": 32.73039527283862,
+      "y": 32.67448138924929,
+      "theta": 0.8829043443579971,
+      "v": 1.4946366836563203,
+      "w": -0.11236339947769065,
+      "time": 31.500000000000178
+    },
+    {
+      "x": 33.2198039991137,
+      "y": 33.240065107532665,
+      "theta": 0.8346308187223173,
+      "v": 1.4972633622145075,
+      "w": -0.08041414104058246,
+      "time": 32.000000000000185
+    },
+    {
+      "x": 33.732369016244526,
+      "y": 33.78629470108173,
+      "theta": 0.8021576467972071,
+      "v": 1.498932848513178,
+      "w": -0.05025842461848295,
+      "time": 32.50000000000019
+    },
+    {
+      "x": 34.25908633391332,
+      "y": 34.319759766157546,
+      "theta": 0.7832752244881229,
+      "v": 1.4997046748713034,
+      "w": -0.026449061996491118,
+      "time": 33.0000000000002
+    },
+    {
+      "x": 34.79316701520151,
+      "y": 34.8462080091731,
+      "theta": 0.7744385169827703,
+      "v": 1.4999573451774186,
+      "w": -0.010053514880980125,
+      "time": 33.500000000000206
+    },
+    {
+      "x": 35.33009083686585,
+      "y": 35.36985185404137,
+      "theta": 0.7720993430502112,
+      "v": 1.4999999760807339,
+      "w": -0.00023809116481885036,
+      "time": 34.00000000000021
+    },
+    {
+      "x": 35.86719782070522,
+      "y": 35.89331469868347,
+      "theta": 0.7733533784319309,
+      "v": 1.4999910881053835,
+      "w": 0.004595924106425325,
+      "time": 34.50000000000022
+    },
+    {
+      "x": 36.40317458031136,
+      "y": 36.41792759891917,
+      "theta": 0.7761353656029799,
+      "v": 1.4999841600917474,
+      "w": 0.006127370404340498,
+      "time": 35.00000000000023
+    },
+    {
+      "x": 36.9375849952953,
+      "y": 36.94413430296819,
+      "theta": 0.779161902377075,
+      "v": 1.4999859500701782,
+      "w": 0.005770855276615489,
+      "time": 35.500000000000234
+    },
+    {
+      "x": 37.47049626762351,
+      "y": 37.471862138317015,
+      "theta": 0.7817624966634122,
+      "v": 1.4999912387679573,
+      "w": 0.004557098057123178,
+      "time": 36.00000000000024
+    },
+    {
+      "x": 38.00221001332467,
+      "y": 38.00080030356305,
+      "theta": 0.7836866531871154,
+      "v": 1.4999958307260575,
+      "w": 0.00314367228585247,
+      "time": 36.50000000000025
+    },
+    {
+      "x": 38.53308905211728,
+      "y": 38.530578900552314,
+      "theta": 0.7849340080911964,
+      "v": 1.4999984970204467,
+      "w": 0.0018874878168327004,
+      "time": 37.000000000000256
+    },
+    {
+      "x": 39.063461181304724,
+      "y": 39.06086632302774,
+      "theta": 0.7856263350084349,
+      "v": 1.4999996316704647,
+      "w": 0.0009343856169755653,
+      "time": 37.50000000000026
+    },
+    {
+      "x": 39.59357805348072,
+      "y": 39.591409417383325,
+      "theta": 0.7859230675710869,
+      "v": 1.4999999617977324,
+      "w": 0.00030092104227977143,
+      "time": 38.00000000000027
+    },
+    {
+      "x": 40.123608677006075,
+      "y": 40.122038789952136,
+      "theta": 0.7859732883490391,
+      "v": 1.4999999983561216,
+      "w": -6.242274706482385e-05,
+      "time": 38.50000000000028
+    },
+    {
+      "x": 40.65365115404649,
+      "y": 40.6526563203101,
+      "theta": 0.7858941657115448,
+      "v": 1.49999997797648,
+      "w": -0.00022848170870316185,
+      "time": 39.000000000000284
+    },
+    {
+      "x": 41.138545846894544,
+      "y": 41.13791204239208,
+      "theta": 0.7856057722425192,
+      "v": 1.1799999747853662,
+      "w": -0.00043445296976862835,
+      "time": 39.50000000000029
+    },
+    {
+      "x": 41.53022796769754,
+      "y": 41.52970422286916,
+      "theta": 0.7854978960342525,
+      "v": 1.0999999993760314,
+      "w": -8.420542145115562e-05,
+      "time": 40.0000000000003
+    },
+    {
+      "x": 41.91910299099713,
+      "y": 41.918646655806334,
+      "theta": 0.7854769858222483,
+      "v": 1.0999999999761065,
+      "w": -1.6477780157009292e-05,
+      "time": 40.500000000000306
+    },
+    {
+      "x": 42.30798206478696,
+      "y": 42.3075850390548,
+      "theta": 0.7854728604099064,
+      "v": 1.0999999999990404,
+      "w": -3.3025620171933667e-06,
+      "time": 41.00000000000031
+    },
+    {
+      "x": 42.68767023638268,
+      "y": 42.68732954836351,
+      "theta": 0.7854720248191445,
+      "v": 0.9999999999999628,
+      "w": -6.817977504791628e-07,
+      "time": 41.50000000000032
+    },
+    {
+      "x": 43.041197550101906,
+      "y": 43.04090901390763,
+      "theta": 0.7854718512764789,
+      "v": 0.9999999999999983,
+      "w": -1.4320529762024137e-07,
+      "time": 42.00000000000033
+    },
+    {
+      "x": 43.394724895207084,
+      "y": 43.39448844807043,
+      "theta": 0.7854718142695614,
+      "v": 0.9999999999999999,
+      "w": -3.1495760444144594e-08,
+      "time": 42.500000000000334
+    },
+    {
+      "x": 43.74825224712907,
+      "y": 43.748067875417426,
+      "theta": 0.7854718059366452,
+      "v": 1.0,
+      "w": -7.42371053519264e-09,
+      "time": 43.00000000000034
+    }
+  ],
+  "fsm_events": [
+    {
+      "sim_time": 0.0,
+      "from_state": "INITIALIZATION",
+      "to_state": "PATH_FOLLOWING",
+      "reason": "Global path loaded",
+      "metadata": {}
+    },
+    {
+      "sim_time": 13.1,
+      "from_state": "PATH_FOLLOWING",
+      "to_state": "TEMPORARY_AVOIDANCE",
+      "reason": "Active evasion: DYNAMIC_APPROACH_1",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.0,
+      "from_state": "TEMPORARY_AVOIDANCE",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.0,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.25m <= 1.0m, dist_cand=5.01m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.0,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.1,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "PATH_FOLLOWING",
+      "reason": "Following path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.2,
+      "from_state": "PATH_FOLLOWING",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.2,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.39m <= 1.0m, dist_cand=5.01m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.2,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.3,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.3,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.45m <= 1.0m, dist_cand=5.02m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.3,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.4,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.4,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.51m <= 1.0m, dist_cand=5.03m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.4,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.5,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.5,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.57m <= 1.0m, dist_cand=5.03m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.5,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.6,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.6,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.62m <= 1.0m, dist_cand=5.04m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.6,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.7,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.7,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.67m <= 1.0m, dist_cand=5.04m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.7,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.8,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.8,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.71m <= 1.0m, dist_cand=5.05m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.8,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.9,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.9,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.75m <= 1.0m, dist_cand=5.06m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 14.9,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.0,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.0,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.78m <= 1.0m, dist_cand=5.06m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.0,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.1,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.1,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.80m <= 1.0m, dist_cand=5.06m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.1,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.2,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.2,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.81m <= 1.0m, dist_cand=5.07m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.2,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.3,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.3,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.82m <= 1.0m, dist_cand=5.07m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.3,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.4,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.4,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.83m <= 1.0m, dist_cand=5.07m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.4,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.5,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.5,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.82m <= 1.0m, dist_cand=5.07m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.5,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.6,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "TEMPORARY_AVOIDANCE",
+      "reason": "Active evasion: DYNAMIC_APPROACH_1",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.9,
+      "from_state": "TEMPORARY_AVOIDANCE",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.9,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.76m <= 1.0m, dist_cand=5.06m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.9,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.0,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.0,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.74m <= 1.0m, dist_cand=5.05m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.0,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.1,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.1,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.72m <= 1.0m, dist_cand=5.05m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.1,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.2,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.2,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.70m <= 1.0m, dist_cand=5.05m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.2,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.3,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.3,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.67m <= 1.0m, dist_cand=5.04m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.3,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.4,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.4,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.64m <= 1.0m, dist_cand=5.04m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.4,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.5,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.5,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.61m <= 1.0m, dist_cand=5.04m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.5,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.6,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.6,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.58m <= 1.0m, dist_cand=5.03m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.6,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.7,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.7,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.55m <= 1.0m, dist_cand=5.03m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.7,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.8,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.8,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.51m <= 1.0m, dist_cand=5.03m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.8,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.9,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.9,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.48m <= 1.0m, dist_cand=5.02m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 16.9,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 17.0,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 17.0,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.44m <= 1.0m, dist_cand=13.01m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 17.0,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 17.1,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 17.1,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.41m <= 1.0m, dist_cand=13.01m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 17.1,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 17.2,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 17.2,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.38m <= 1.0m, dist_cand=13.01m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 17.2,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 17.3,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "PATH_FOLLOWING",
+      "reason": "Following path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 18.2,
+      "from_state": "PATH_FOLLOWING",
+      "to_state": "TEMPORARY_AVOIDANCE",
+      "reason": "Active evasion: DYNAMIC_APPROACH_2",
+      "metadata": {}
+    },
+    {
+      "sim_time": 20.0,
+      "from_state": "TEMPORARY_AVOIDANCE",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 22.2,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "TEMPORARY_AVOIDANCE",
+      "reason": "Active evasion: DYNAMIC_APPROACH_2",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.5,
+      "from_state": "TEMPORARY_AVOIDANCE",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 28.9,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.99m <= 1.0m, dist_cand=5.10m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 28.9,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.0,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.0,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.96m <= 1.0m, dist_cand=5.09m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.0,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.1,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.1,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.92m <= 1.0m, dist_cand=5.08m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.1,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.2,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.2,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.88m <= 1.0m, dist_cand=5.08m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.2,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.3,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.3,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.83m <= 1.0m, dist_cand=5.07m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.3,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.4,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.4,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.79m <= 1.0m, dist_cand=5.06m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.4,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.5,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.5,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.74m <= 1.0m, dist_cand=5.06m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.5,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.6,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.6,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.70m <= 1.0m, dist_cand=5.05m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.6,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.7,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.7,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.65m <= 1.0m, dist_cand=5.04m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.7,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.8,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.8,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.61m <= 1.0m, dist_cand=5.04m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.8,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.9,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.9,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.56m <= 1.0m, dist_cand=5.03m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 29.9,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.0,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.0,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.52m <= 1.0m, dist_cand=5.03m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.0,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.1,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.1,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.47m <= 1.0m, dist_cand=5.02m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.1,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.2,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.2,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.43m <= 1.0m, dist_cand=5.02m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.2,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.3,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.3,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.39m <= 1.0m, dist_cand=5.02m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.3,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.4,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.4,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.35m <= 1.0m, dist_cand=5.01m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.4,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 30.5,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "PATH_FOLLOWING",
+      "reason": "Following path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 43.3,
+      "from_state": "PATH_FOLLOWING",
+      "to_state": "GOAL_REACHED",
+      "reason": "Destination reached cleanly (dist=1.47m <= 1.5m)",
+      "metadata": {}
+    }
+  ]
+}

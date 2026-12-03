@@ -1,0 +1,67 @@
+# Experiment Evaluation Configuration
+experiment:
+  num_trials: 10         # trials per scenario for statistical validity
+  base_seed: 42          # deterministic seed base
+  timeout_seconds: 90.0  # max simulation time per trial
+  metrics_output_dir: "results/processed"
+  raw_output_dir: "results/raw"
+
+algorithms:
+  - id: "M1"
+    name: "A* + Conventional DWA (No Path Recovery)"
+    has_prediction: false
+    has_recovery: false
+    recovery_type: "none"
+  - id: "M2"
+    name: "A* + DWA + Nearest-Waypoint Recovery"
+    has_prediction: false
+    has_recovery: true
+    recovery_type: "nearest"
+  - id: "M3"
+    name: "Dynamic Prediction + Fixed-Lookahead Recovery"
+    has_prediction: true
+    has_recovery: true
+    recovery_type: "fixed_lookahead"
+  - id: "M4"
+    name: "Proposed PUA-GPR (Progress- & Uncertainty-Aware Recovery)"
+    has_prediction: true
+    has_recovery: true
+    recovery_type: "proposed_pua_gpr"
+
+scenarios:
+  - id: "empty"
+    name: "Empty Environment Baseline"
+  - id: "static_obstacle"
+    name: "Static Obstacle Blockage"
+  - id: "single_crossing"
+    name: "Single Dynamic Crossing Obstacle"
+  - id: "multiple_dynamic"
+    name: "Multiple Dynamic Crossing Obstacles"
+  - id: "sudden_turn"
+    name: "Sudden Dynamic Obstacle Heading Shift"
+  - id: "sudden_accel"
+    name: "Sudden Dynamic Obstacle Acceleration"
+  - id: "nearest_unsafe"
+    name: "Nearest Recovery Point Unsafe"
+  - id: "multi_candidate_feasible"
+    name: "Multiple Feasible Candidates Under Varied Progress"
+  - id: "high_uncertainty"
+    name: "High Sensor Noise & Prediction Uncertainty"
+  - id: "narrow_passage"
+    name: "Narrow Corridor With Moving Obstacle"
+  - id: "repeated_interference"
+    name: "Recovery Interrupted by Secondary Dynamic Obstacle"
+  - id: "multi_interference_dense"
+    name: "Dense Dynamic Obstacles with Repeated Interference"
+  - id: "all_candidates_unsafe"
+    name: "All Forward Recovery Candidates Temporarily Blocked"
+  - id: "destination_blocked"
+    name: "Dynamic Obstacle Hovering Near Destination"
+  - id: "close_to_route"
+    name: "Rover Starts Off-Route Close to Global Path"
+  - id: "drawn_path_scenario"
+    name: "Manually Drawn Custom Path with Moving Obstacles"
+  - id: "high_speed_rover"
+    name: "High Speed Rover Under Dynamic Constraints"
+  - id: "dense_obstacle_clutter"
+    name: "High Obstacle Density Random Clutter"

@@ -1,0 +1,1157 @@
+{
+  "metrics": {
+    "trial_id": "scenario_a_M4_seed42",
+    "algorithm_id": "M4",
+    "scenario_id": "scenario_a",
+    "seed": 42,
+    "goal_success": 1.0,
+    "collision": 0.0,
+    "min_clearance": 2.249,
+    "path_length": 55.46,
+    "travel_time": 43.3,
+    "max_deviation": 1.123,
+    "recovery_success": 1.0,
+    "recovery_time": 7.4,
+    "recovery_attempts": 18,
+    "target_switches": 0,
+    "unnecessary_switches_prevented": 0,
+    "emergency_stops": 0,
+    "replanning_frequency": 18,
+    "mean_comp_time_ms": 1.15,
+    "max_comp_time_ms": 8.24
+  },
+  "trajectory": [
+    {
+      "x": 5.0,
+      "y": 5.0,
+      "theta": 0.7853981633974483,
+      "v": 0.0,
+      "w": 0.0,
+      "time": 0.0
+    },
+    {
+      "x": 5.070710678118655,
+      "y": 5.070710678118655,
+      "theta": 0.7853981633974483,
+      "v": 0.4000000000000001,
+      "w": 0.0,
+      "time": 0.5
+    },
+    {
+      "x": 5.282842712474619,
+      "y": 5.282842712474619,
+      "theta": 0.7853981633974483,
+      "v": 0.8000000000000003,
+      "w": 0.0,
+      "time": 0.9999999999999999
+    },
+    {
+      "x": 5.636396103067893,
+      "y": 5.636396103067893,
+      "theta": 0.7853981633974483,
+      "v": 1.2000000000000006,
+      "w": 0.0,
+      "time": 1.5000000000000002
+    },
+    {
+      "x": 6.126421102430171,
+      "y": 6.126421102430171,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 2.0000000000000004
+    },
+    {
+      "x": 6.65675118832008,
+      "y": 6.65675118832008,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 2.500000000000001
+    },
+    {
+      "x": 7.18708127420999,
+      "y": 7.18708127420999,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 3.0000000000000013
+    },
+    {
+      "x": 7.7174113600998995,
+      "y": 7.7174113600998995,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 3.5000000000000018
+    },
+    {
+      "x": 8.24774144598981,
+      "y": 8.24774144598981,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 4.000000000000002
+    },
+    {
+      "x": 8.77807153187972,
+      "y": 8.77807153187972,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 4.5
+    },
+    {
+      "x": 9.30840161776963,
+      "y": 9.30840161776963,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 4.999999999999998
+    },
+    {
+      "x": 9.838731703659539,
+      "y": 9.838731703659539,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 5.4999999999999964
+    },
+    {
+      "x": 10.369061789549448,
+      "y": 10.369061789549448,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 5.999999999999995
+    },
+    {
+      "x": 10.899391875439358,
+      "y": 10.899391875439358,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 6.499999999999993
+    },
+    {
+      "x": 11.429721961329268,
+      "y": 11.429721961329268,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 6.999999999999991
+    },
+    {
+      "x": 11.960052047219177,
+      "y": 11.960052047219177,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 7.499999999999989
+    },
+    {
+      "x": 12.490382133109087,
+      "y": 12.490382133109087,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 7.999999999999988
+    },
+    {
+      "x": 13.020712218998996,
+      "y": 13.020712218998996,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 8.499999999999986
+    },
+    {
+      "x": 13.551042304888906,
+      "y": 13.551042304888906,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 8.999999999999984
+    },
+    {
+      "x": 14.081372390778816,
+      "y": 14.081372390778816,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 9.499999999999982
+    },
+    {
+      "x": 14.611702476668725,
+      "y": 14.611702476668725,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 9.99999999999998
+    },
+    {
+      "x": 15.142032562558635,
+      "y": 15.142032562558635,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 10.499999999999979
+    },
+    {
+      "x": 15.672362648448544,
+      "y": 15.672362648448544,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 10.999999999999977
+    },
+    {
+      "x": 16.202692734338456,
+      "y": 16.202692734338456,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 11.499999999999975
+    },
+    {
+      "x": 16.733022820228374,
+      "y": 16.733022820228374,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 11.999999999999973
+    },
+    {
+      "x": 17.263352906118293,
+      "y": 17.263352906118293,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 12.499999999999972
+    },
+    {
+      "x": 17.79368299200821,
+      "y": 17.79368299200821,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 12.99999999999997
+    },
+    {
+      "x": 18.32401307789813,
+      "y": 18.32401307789813,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 13.499999999999968
+    },
+    {
+      "x": 18.854343163788048,
+      "y": 18.854343163788048,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 13.999999999999966
+    },
+    {
+      "x": 19.384673249677967,
+      "y": 19.384673249677967,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 14.499999999999964
+    },
+    {
+      "x": 19.915003335567885,
+      "y": 19.915003335567885,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 14.999999999999963
+    },
+    {
+      "x": 20.445333421457804,
+      "y": 20.445333421457804,
+      "theta": 0.7853981633974483,
+      "v": 1.5,
+      "w": 0.0,
+      "time": 15.499999999999961
+    },
+    {
+      "x": 20.926198541774667,
+      "y": 20.88196302725437,
+      "theta": 0.6621838776831628,
+      "v": 1.0999999999999996,
+      "w": -0.19285714285714273,
+      "time": 15.99999999999996
+    },
+    {
+      "x": 21.291962451171727,
+      "y": 21.143875309434577,
+      "theta": 0.5753981633974492,
+      "v": 0.6999999999999993,
+      "w": -0.17142857142857149,
+      "time": 16.499999999999964
+    },
+    {
+      "x": 21.516051099534547,
+      "y": 21.27714330280771,
+      "theta": 0.4896838776831647,
+      "v": 0.43014927508505535,
+      "w": -0.17142857142857149,
+      "time": 16.99999999999997
+    },
+    {
+      "x": 21.717837914903047,
+      "y": 21.37369878322082,
+      "theta": 0.40396959196888016,
+      "v": 0.464380164168332,
+      "w": -0.17142857142857149,
+      "time": 17.49999999999998
+    },
+    {
+      "x": 21.940882937653605,
+      "y": 21.46051652334995,
+      "theta": 0.3589695919688807,
+      "v": 0.4870788869728339,
+      "w": 0.0,
+      "time": 17.999999999999986
+    },
+    {
+      "x": 22.17137695092637,
+      "y": 21.543858252068194,
+      "theta": 0.343969591968881,
+      "v": 0.4922793379665526,
+      "w": 0.0,
+      "time": 18.499999999999993
+    },
+    {
+      "x": 22.403098603228084,
+      "y": 21.62686314651278,
+      "theta": 0.343969591968881,
+      "v": 0.4922793379665526,
+      "w": 0.0,
+      "time": 19.0
+    },
+    {
+      "x": 22.6348202555298,
+      "y": 21.709868040957364,
+      "theta": 0.343969591968881,
+      "v": 0.4922793379665526,
+      "w": 0.0,
+      "time": 19.500000000000007
+    },
+    {
+      "x": 22.866541907831515,
+      "y": 21.79287293540195,
+      "theta": 0.343969591968881,
+      "v": 0.4922793379665526,
+      "w": 0.0,
+      "time": 20.000000000000014
+    },
+    {
+      "x": 23.09826356013323,
+      "y": 21.875877829846534,
+      "theta": 0.343969591968881,
+      "v": 0.4922793379665526,
+      "w": 0.0,
+      "time": 20.50000000000002
+    },
+    {
+      "x": 23.329985212434945,
+      "y": 21.95888272429112,
+      "theta": 0.343969591968881,
+      "v": 0.4922793379665526,
+      "w": 0.0,
+      "time": 21.00000000000003
+    },
+    {
+      "x": 23.564634739924962,
+      "y": 22.052264997183528,
+      "theta": 0.45968387768316665,
+      "v": 0.5110250916106545,
+      "w": 0.5142857142857145,
+      "time": 21.500000000000036
+    },
+    {
+      "x": 23.82112752682104,
+      "y": 22.234128121226657,
+      "theta": 0.7492180764418137,
+      "v": 0.7510250916106547,
+      "w": 0.4632704155237022,
+      "time": 22.000000000000043
+    },
+    {
+      "x": 24.13733590702817,
+      "y": 22.58868859007307,
+      "theta": 0.9035703644319328,
+      "v": 1.151025091610655,
+      "w": 0.18059889936622997,
+      "time": 22.50000000000005
+    },
+    {
+      "x": 24.535327130592115,
+      "y": 23.131177392487988,
+      "theta": 0.9593794764162871,
+      "v": 1.4988619243820183,
+      "w": 0.0584350809019869,
+      "time": 23.000000000000057
+    },
+    {
+      "x": 24.923339030174482,
+      "y": 23.74680751132735,
+      "theta": 1.0580375319571527,
+      "v": 1.4902286612677198,
+      "w": 0.14123957598985792,
+      "time": 23.500000000000064
+    },
+    {
+      "x": 25.277481239043684,
+      "y": 24.406451901736403,
+      "theta": 1.085283064806223,
+      "v": 1.499829213575759,
+      "w": -0.01930354190909669,
+      "time": 24.00000000000007
+    },
+    {
+      "x": 25.635808175158136,
+      "y": 25.06394266220091,
+      "theta": 1.0514492515662068,
+      "v": 1.49510427549783,
+      "w": -0.10533946035642978,
+      "time": 24.500000000000078
+    },
+    {
+      "x": 26.0254346357944,
+      "y": 25.70074220289548,
+      "theta": 0.9896506475151394,
+      "v": 1.4922079403955741,
+      "w": -0.1343475028225529,
+      "time": 25.000000000000085
+    },
+    {
+      "x": 26.45567123615068,
+      "y": 26.31029373527562,
+      "theta": 0.9233417023394344,
+      "v": 1.4931630152133233,
+      "w": -0.126589170030888,
+      "time": 25.500000000000092
+    },
+    {
+      "x": 26.923765047543412,
+      "y": 26.892579187574693,
+      "theta": 0.8661528590367729,
+      "v": 1.4957177036237026,
+      "w": -0.1004862662531421,
+      "time": 26.0000000000001
+    },
+    {
+      "x": 27.421254681150064,
+      "y": 27.451686586420614,
+      "theta": 0.8236341442841213,
+      "v": 1.4979502599503496,
+      "w": -0.06962085772442297,
+      "time": 26.500000000000107
+    },
+    {
+      "x": 27.938617668551707,
+      "y": 27.99372801352504,
+      "theta": 0.7959639005458317,
+      "v": 1.499256654909895,
+      "w": -0.0419532375918579,
+      "time": 27.000000000000114
+    },
+    {
+      "x": 28.467726418408365,
+      "y": 28.52497136650258,
+      "theta": 0.7805467950226594,
+      "v": 1.49981620788604,
+      "w": -0.020866867750855694,
+      "time": 27.50000000000012
+    },
+    {
+      "x": 29.00264061376897,
+      "y": 29.050616809735633,
+      "theta": 0.7738943512403447,
+      "v": 1.499980429696094,
+      "w": -0.006810027295660559,
+      "time": 28.000000000000128
+    },
+    {
+      "x": 29.539511319822704,
+      "y": 29.574321076373025,
+      "theta": 0.7727196275936219,
+      "v": 1.4999993100805402,
+      "w": 0.0012787242031616108,
+      "time": 28.500000000000135
+    },
+    {
+      "x": 30.07614981033132,
+      "y": 30.09826276341361,
+      "theta": 0.7744303524715379,
+      "v": 1.499989467124539,
+      "w": 0.004996498235909283,
+      "time": 29.000000000000142
+    },
+    {
+      "x": 30.611540677022855,
+      "y": 30.62347342069926,
+      "theta": 0.7772412360093677,
+      "v": 1.4999852598188552,
+      "w": 0.005910871946048932,
+      "time": 29.50000000000015
+    },
+    {
+      "x": 31.14541279876629,
+      "y": 31.150227596922072,
+      "theta": 0.7800826398907161,
+      "v": 1.499988184351048,
+      "w": 0.005292161313150819,
+      "time": 30.000000000000156
+    },
+    {
+      "x": 31.67790555297275,
+      "y": 31.678379296106243,
+      "theta": 0.7824269917499773,
+      "v": 1.499993125557293,
+      "w": 0.004036687154652566,
+      "time": 30.500000000000163
+    },
+    {
+      "x": 32.20933460389892,
+      "y": 32.20760459393201,
+      "theta": 0.7841063715328414,
+      "v": 1.4999969320948139,
+      "w": 0.002696672915174302,
+      "time": 31.00000000000017
+    },
+    {
+      "x": 32.74004569134882,
+      "y": 32.7375520000688,
+      "theta": 0.785158650392134,
+      "v": 1.499998977456256,
+      "w": 0.001556856854356705,
+      "time": 31.500000000000178
+    },
+    {
+      "x": 33.27033724372619,
+      "y": 33.26792021496208,
+      "theta": 0.7857153051423773,
+      "v": 1.499999781228854,
+      "w": 0.000720116804402451,
+      "time": 32.000000000000185
+    },
+    {
+      "x": 33.80043078169395,
+      "y": 33.79848667868634,
+      "theta": 0.7859298003104023,
+      "v": 1.4999999860190687,
+      "w": 0.00018204387145637872,
+      "time": 32.50000000000019
+    },
+    {
+      "x": 34.33047024579489,
+      "y": 34.32910722473065,
+      "theta": 0.7859386772280148,
+      "v": 1.4999999945815634,
+      "w": -0.00011333004278036099,
+      "time": 33.0000000000002
+    },
+    {
+      "x": 34.86053568132528,
+      "y": 34.859701817855715,
+      "theta": 0.7858456158140692,
+      "v": 1.499999976294132,
+      "w": -0.00023704784450366274,
+      "time": 33.500000000000206
+    },
+    {
+      "x": 35.390661481936085,
+      "y": 35.39023609072485,
+      "theta": 0.7857195783243869,
+      "v": 1.499999972630453,
+      "w": -0.0002547075967619975,
+      "time": 34.00000000000021
+    },
+    {
+      "x": 35.92085355185231,
+      "y": 35.92070413902103,
+      "theta": 0.7856001592152695,
+      "v": 1.499999980055435,
+      "w": -0.0002174304605748884,
+      "time": 34.50000000000022
+    },
+    {
+      "x": 36.45110282815871,
+      "y": 36.45111501101954,
+      "theta": 0.7855054874827267,
+      "v": 1.4999999891916647,
+      "w": -0.00016006173075927506,
+      "time": 35.00000000000023
+    },
+    {
+      "x": 36.98139457935876,
+      "y": 36.98148342343428,
+      "theta": 0.785439950679498,
+      "v": 1.4999999955046959,
+      "w": -0.00010322565422770595,
+      "time": 35.500000000000234
+    },
+    {
+      "x": 37.51171396360423,
+      "y": 37.5118242087659,
+      "theta": 0.7854004401502248,
+      "v": 1.4999999986345847,
+      "w": -5.689059478209428e-05,
+      "time": 36.00000000000024
+    },
+    {
+      "x": 38.04204875984726,
+      "y": 38.042149583752675,
+      "theta": 0.7853807493338123,
+      "v": 1.4999999997564157,
+      "w": -2.4028831458361133e-05,
+      "time": 36.50000000000025
+    },
+    {
+      "x": 38.57239022785285,
+      "y": 38.572468287219685,
+      "theta": 0.7853742782733528,
+      "v": 1.4999999999943392,
+      "w": -3.66308890176959e-06,
+      "time": 37.000000000000256
+    },
+    {
+      "x": 39.10273290059589,
+      "y": 39.102785785953046,
+      "theta": 0.7853754242630915,
+      "v": 1.4999999999797093,
+      "w": 6.935142767552038e-06,
+      "time": 37.50000000000026
+    },
+    {
+      "x": 39.63307389325123,
+      "y": 39.633104964825975,
+      "theta": 0.7853800807732121,
+      "v": 1.499999999950269,
+      "w": 1.0857310505625235e-05,
+      "time": 38.00000000000027
+    },
+    {
+      "x": 40.16341210080591,
+      "y": 40.16342692888894,
+      "theta": 0.7853856113274267,
+      "v": 1.4999999999506564,
+      "w": 1.0814932570899594e-05,
+      "time": 38.50000000000028
+    },
+    {
+      "x": 40.693747485860236,
+      "y": 40.693751715530965,
+      "theta": 0.785390571871913,
+      "v": 1.4999999999669908,
+      "w": 8.845548661337282e-06,
+      "time": 39.000000000000284
+    },
+    {
+      "x": 41.17882512544192,
+      "y": 41.17882457970302,
+      "theta": 0.7853961427277807,
+      "v": 1.1799999999705877,
+      "w": 7.2399748329843305e-06,
+      "time": 39.50000000000029
+    },
+    {
+      "x": 41.57056263549044,
+      "y": 41.57056138320603,
+      "theta": 0.7853979409039091,
+      "v": 1.0999999999998262,
+      "w": 1.4050773045060083e-06,
+      "time": 40.0000000000003
+    },
+    {
+      "x": 41.95947136682768,
+      "y": 41.95947011117395,
+      "theta": 0.7853982900854164,
+      "v": 1.0999999999999934,
+      "w": 2.7557001347489063e-07,
+      "time": 40.500000000000306
+    },
+    {
+      "x": 42.34838003047546,
+      "y": 42.348378906831364,
+      "theta": 0.7853983591451357,
+      "v": 1.0999999999999999,
+      "w": 5.538932867921176e-08,
+      "time": 41.00000000000031
+    },
+    {
+      "x": 42.7372886806116,
+      "y": 42.73728771600042,
+      "theta": 0.7853983731782304,
+      "v": 1.1,
+      "w": 1.1494505347542372e-08,
+      "time": 41.50000000000032
+    },
+    {
+      "x": 43.12619732796844,
+      "y": 43.12619652794876,
+      "theta": 0.785398376133644,
+      "v": 1.1,
+      "w": 2.4907687024011693e-09,
+      "time": 42.00000000000033
+    },
+    {
+      "x": 43.507018396864,
+      "y": 43.50701775917572,
+      "theta": 0.7853983767876151,
+      "v": 0.996031457031324,
+      "w": 5.730993457575551e-10,
+      "time": 42.500000000000334
+    },
+    {
+      "x": 43.82077095422341,
+      "y": 43.820770450495424,
+      "theta": 0.7853983769403845,
+      "v": 0.7867142762122905,
+      "w": 1.3551160193969736e-10,
+      "time": 43.00000000000034
+    }
+  ],
+  "fsm_events": [
+    {
+      "sim_time": 0.0,
+      "from_state": "INITIALIZATION",
+      "to_state": "PATH_FOLLOWING",
+      "reason": "Global path loaded",
+      "metadata": {}
+    },
+    {
+      "sim_time": 15.6,
+      "from_state": "PATH_FOLLOWING",
+      "to_state": "TEMPORARY_AVOIDANCE",
+      "reason": "Active evasion: DYNAMIC_INTERCEPT_1",
+      "metadata": {}
+    },
+    {
+      "sim_time": 21.2,
+      "from_state": "TEMPORARY_AVOIDANCE",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 21.2,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.99m <= 1.0m, dist_cand=6.08m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 21.2,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 21.3,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 21.5,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "TEMPORARY_AVOIDANCE",
+      "reason": "Active evasion: DYNAMIC_APPROACH_1",
+      "metadata": {}
+    },
+    {
+      "sim_time": 21.6,
+      "from_state": "TEMPORARY_AVOIDANCE",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 21.8,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "TEMPORARY_AVOIDANCE",
+      "reason": "Active evasion: DYNAMIC_APPROACH_1",
+      "metadata": {}
+    },
+    {
+      "sim_time": 21.9,
+      "from_state": "TEMPORARY_AVOIDANCE",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.1,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.99m <= 1.0m, dist_cand=5.10m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.1,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.2,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.2,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.97m <= 1.0m, dist_cand=5.09m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.2,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.3,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.3,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.94m <= 1.0m, dist_cand=5.09m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.3,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.4,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.4,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.91m <= 1.0m, dist_cand=5.08m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.4,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.5,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.5,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.87m <= 1.0m, dist_cand=5.08m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.5,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.6,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.6,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.83m <= 1.0m, dist_cand=5.07m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.6,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.7,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.7,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.79m <= 1.0m, dist_cand=5.06m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.7,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.8,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.8,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.75m <= 1.0m, dist_cand=5.06m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.8,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.9,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.9,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.70m <= 1.0m, dist_cand=5.05m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 23.9,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.0,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.0,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.66m <= 1.0m, dist_cand=5.04m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.0,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.1,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.1,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.62m <= 1.0m, dist_cand=5.04m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.1,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.2,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.2,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.57m <= 1.0m, dist_cand=5.03m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.2,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.3,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.3,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.53m <= 1.0m, dist_cand=5.03m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.3,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.4,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.4,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.49m <= 1.0m, dist_cand=5.02m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.4,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.5,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.5,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.44m <= 1.0m, dist_cand=5.02m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.5,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.6,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.6,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.40m <= 1.0m, dist_cand=5.02m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.6,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.7,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "RECOVERY_EXECUTION",
+      "reason": "Executing recovery toward p*",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.7,
+      "from_state": "RECOVERY_EXECUTION",
+      "to_state": "RECOVERY_VERIFICATION",
+      "reason": "REJOIN_VERIFIED (cross_track=0.37m <= 1.0m, dist_cand=5.01m)",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.7,
+      "from_state": "RECOVERY_VERIFICATION",
+      "to_state": "GLOBAL_PATH_CONTINUATION",
+      "reason": "Resuming global path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 24.8,
+      "from_state": "GLOBAL_PATH_CONTINUATION",
+      "to_state": "PATH_FOLLOWING",
+      "reason": "Following path",
+      "metadata": {}
+    },
+    {
+      "sim_time": 43.3,
+      "from_state": "PATH_FOLLOWING",
+      "to_state": "GOAL_REACHED",
+      "reason": "Destination reached cleanly (dist=1.45m <= 1.5m)",
+      "metadata": {}
+    }
+  ]
+}
